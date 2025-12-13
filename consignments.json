@@ -1,0 +1,1185 @@
+{
+  "IP-2025-3627": {
+    "id": "IP-2025-3627",
+    "sender": "Test Sender",
+    "senderPhone": "1234567890",
+    "receiver": "Test Receiver",
+    "receiverPhone": "0987654321",
+    "originId": "DEL",
+    "destId": "BOM",
+    "priority": "fastest",
+    "weight": 1,
+    "type": "Parcel",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-09T20:40:01.943Z",
+    "eta": "2025-12-09T22:40:01.942Z",
+    "route": {
+      "path": [
+        {
+          "from": "DEL",
+          "to": "BOM",
+          "mode": "air",
+          "distance": 1148,
+          "duration": 120,
+          "reliability": 0.95,
+          "cost": 50,
+          "maxCapacity": 500,
+          "currentLoad": 0,
+          "id": "edge_0"
+        }
+      ],
+      "totalDuration": 120,
+      "totalReliability": 0.95,
+      "totalCost": 50
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-09T20:40:01.943Z",
+        "location": "DEL",
+        "description": "Booked Parcel (1kg)"
+      }
+    ]
+  },
+  "IP-2025-9725": {
+    "id": "IP-2025-9725",
+    "sender": "erhergre",
+    "senderPhone": "78799999779",
+    "receiver": "etyweyeye",
+    "receiverPhone": "4546565",
+    "originId": "SBP",
+    "destId": "ASR",
+    "priority": "fastest",
+    "weight": 0.6,
+    "type": "Electronics",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T18:55:14.758Z",
+    "eta": "2025-12-11T07:40:14.757Z",
+    "route": {
+      "path": [
+        {
+          "from": "SBP",
+          "to": "ROU",
+          "mode": "rail",
+          "distance": 160,
+          "duration": 150,
+          "reliability": 0.92,
+          "cost": 4,
+          "maxCapacity": 800,
+          "currentLoad": 789.5801951191245,
+          "id": "edge_138"
+        },
+        {
+          "from": "ROU",
+          "to": "RNC",
+          "mode": "rail",
+          "distance": 170,
+          "duration": 180,
+          "reliability": 0.9,
+          "cost": 4,
+          "maxCapacity": 800,
+          "currentLoad": 193.0845937318588,
+          "id": "edge_139"
+        },
+        {
+          "from": "RNC",
+          "to": "DEL",
+          "mode": "air",
+          "distance": 1000,
+          "duration": 110,
+          "reliability": 0.94,
+          "cost": 45,
+          "maxCapacity": 300,
+          "currentLoad": 124.92311352349843,
+          "id": "edge_54"
+        },
+        {
+          "from": "DEL",
+          "to": "IXC",
+          "mode": "air",
+          "distance": 240,
+          "duration": 45,
+          "reliability": 0.98,
+          "cost": 25,
+          "maxCapacity": 400,
+          "currentLoad": 0,
+          "id": "edge_61"
+        },
+        {
+          "from": "IXC",
+          "to": "LB",
+          "mode": "road",
+          "distance": 100,
+          "duration": 120,
+          "reliability": 0.92,
+          "cost": 4,
+          "maxCapacity": 200,
+          "currentLoad": 146.98667547332826,
+          "id": "edge_171"
+        },
+        {
+          "from": "LB",
+          "to": "ASR",
+          "mode": "road",
+          "distance": 140,
+          "duration": 160,
+          "reliability": 0.9,
+          "cost": 5,
+          "maxCapacity": 200,
+          "currentLoad": 97.10949258675238,
+          "id": "edge_172"
+        }
+      ],
+      "totalDuration": 765,
+      "totalReliability": 0.6316,
+      "totalCost": 87
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T18:55:14.758Z",
+        "location": "SBP",
+        "description": "Booked Electronics (0.6kg)"
+      }
+    ]
+  },
+  "IP-2025-9238": {
+    "id": "IP-2025-9238",
+    "sender": "md firdaush",
+    "senderPhone": "9973084694",
+    "receiver": "hari",
+    "receiverPhone": "99864512",
+    "originId": "VEL",
+    "destId": "IXM",
+    "priority": "fastest",
+    "weight": 0.5,
+    "type": "Electronics",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T20:04:55.533Z",
+    "eta": "2025-12-11T06:34:55.531Z",
+    "route": {
+      "path": [
+        {
+          "from": "VEL",
+          "to": "MAA",
+          "mode": "road",
+          "distance": 140,
+          "duration": 180,
+          "reliability": 0.94,
+          "cost": 4,
+          "maxCapacity": 600,
+          "currentLoad": 24.954190315792253,
+          "id": "edge_575"
+        },
+        {
+          "from": "MAA",
+          "to": "TNJ",
+          "mode": "rail",
+          "distance": 350,
+          "duration": 300,
+          "reliability": 0.9,
+          "cost": 7,
+          "maxCapacity": 1000,
+          "currentLoad": 27.485821383010915,
+          "id": "edge_114"
+        },
+        {
+          "from": "TNJ",
+          "to": "TRI",
+          "mode": "rail",
+          "distance": 60,
+          "duration": 50,
+          "reliability": 0.95,
+          "cost": 2,
+          "maxCapacity": 1000,
+          "currentLoad": 58.31291735829978,
+          "id": "edge_115"
+        },
+        {
+          "from": "TRI",
+          "to": "IXM",
+          "mode": "rail",
+          "distance": 130,
+          "duration": 100,
+          "reliability": 0.93,
+          "cost": 3,
+          "maxCapacity": 1000,
+          "currentLoad": 298.8149528181388,
+          "id": "edge_116"
+        }
+      ],
+      "totalDuration": 630,
+      "totalReliability": 0.7474,
+      "totalCost": 16
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T20:04:55.533Z",
+        "location": "VEL",
+        "description": "Booked Electronics (0.5kg)"
+      }
+    ]
+  },
+  "IP-2025-7272": {
+    "id": "IP-2025-7272",
+    "sender": "md firdaush",
+    "senderPhone": "9973084694",
+    "receiver": "hari",
+    "receiverPhone": "99864512",
+    "originId": "VEL",
+    "destId": "KID_WAI_SO",
+    "priority": "fastest",
+    "weight": 0.5,
+    "type": "Electronics",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T20:05:17.113Z",
+    "eta": "2025-12-11T05:10:17.113Z",
+    "route": {
+      "path": [
+        {
+          "from": "VEL",
+          "to": "MAA",
+          "mode": "road",
+          "distance": 140,
+          "duration": 180,
+          "reliability": 0.94,
+          "cost": 4,
+          "maxCapacity": 600,
+          "currentLoad": 31.22670093039728,
+          "id": "edge_575"
+        },
+        {
+          "from": "MAA",
+          "to": "DEL",
+          "mode": "air",
+          "distance": 1760,
+          "duration": 170,
+          "reliability": 0.94,
+          "cost": 60,
+          "maxCapacity": 400,
+          "currentLoad": 0,
+          "id": "edge_5"
+        },
+        {
+          "from": "DEL",
+          "to": "LKO",
+          "mode": "air",
+          "distance": 420,
+          "duration": 60,
+          "reliability": 0.96,
+          "cost": 25,
+          "maxCapacity": 300,
+          "currentLoad": 245.57586935279,
+          "id": "edge_33"
+        },
+        {
+          "from": "LKO",
+          "to": "CNB",
+          "mode": "rail",
+          "distance": 80,
+          "duration": 90,
+          "reliability": 0.95,
+          "cost": 3,
+          "maxCapacity": 1000,
+          "currentLoad": 243.33502758577436,
+          "id": "edge_80"
+        },
+        {
+          "from": "CNB",
+          "to": "KNP_HO",
+          "mode": "road",
+          "distance": 3,
+          "duration": 15,
+          "reliability": 0.98,
+          "cost": 1,
+          "maxCapacity": 500,
+          "currentLoad": 159.98897608494795,
+          "id": "edge_499"
+        },
+        {
+          "from": "KNP_HO",
+          "to": "KID_WAI_SO",
+          "mode": "road",
+          "distance": 8,
+          "duration": 30,
+          "reliability": 0.9,
+          "cost": 2,
+          "maxCapacity": 300,
+          "currentLoad": 219.5063905080368,
+          "id": "edge_505"
+        }
+      ],
+      "totalDuration": 545,
+      "totalReliability": 0.7108,
+      "totalCost": 95
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T20:05:17.113Z",
+        "location": "VEL",
+        "description": "Booked Electronics (0.5kg)"
+      }
+    ]
+  },
+  "IP-2025-2718": {
+    "id": "IP-2025-2718",
+    "sender": "fhfshsdhdsh",
+    "senderPhone": "4646467555",
+    "receiver": "uettueuteut",
+    "receiverPhone": "5667676766",
+    "originId": "AMD",
+    "destId": "ALI",
+    "priority": "fastest",
+    "weight": 0.5,
+    "type": "Electronics",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T20:09:01.944Z",
+    "eta": "2025-12-11T06:09:01.944Z",
+    "route": {
+      "path": [
+        {
+          "from": "AMD",
+          "to": "DEL",
+          "mode": "air",
+          "distance": 750,
+          "duration": 90,
+          "reliability": 0.96,
+          "cost": 35,
+          "maxCapacity": 350,
+          "currentLoad": 36.87254167152953,
+          "id": "edge_26"
+        },
+        {
+          "from": "DEL",
+          "to": "GWL",
+          "mode": "rail",
+          "distance": 310,
+          "duration": 240,
+          "reliability": 0.94,
+          "cost": 6,
+          "maxCapacity": 1200,
+          "currentLoad": 68.86176314236964,
+          "id": "edge_94"
+        },
+        {
+          "from": "GWL",
+          "to": "AGR",
+          "mode": "road",
+          "distance": 120,
+          "duration": 150,
+          "reliability": 0.92,
+          "cost": 4,
+          "maxCapacity": 500,
+          "currentLoad": 31.823146850312725,
+          "id": "edge_571"
+        },
+        {
+          "from": "AGR",
+          "to": "ALI",
+          "mode": "road",
+          "distance": 90,
+          "duration": 120,
+          "reliability": 0.9,
+          "cost": 3,
+          "maxCapacity": 500,
+          "currentLoad": 28.452934502893623,
+          "id": "edge_528"
+        }
+      ],
+      "totalDuration": 600,
+      "totalReliability": 0.7472,
+      "totalCost": 48
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T20:09:01.944Z",
+        "location": "AMD",
+        "description": "Booked Electronics (0.5kg)"
+      }
+    ]
+  },
+  "IP-2025-5621": {
+    "id": "IP-2025-5621",
+    "sender": "jtuotutyy",
+    "senderPhone": "4476777",
+    "receiver": "5y53uei",
+    "receiverPhone": "56676\\75",
+    "originId": "ANR_SO",
+    "destId": "AND_HO",
+    "priority": "fastest",
+    "weight": 0.5,
+    "type": "Electronics",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T20:39:37.161Z",
+    "eta": "2025-12-10T23:49:37.160Z",
+    "route": {
+      "path": [
+        {
+          "from": "ANR_SO",
+          "to": "MAA",
+          "mode": "road",
+          "distance": 10,
+          "duration": 30,
+          "reliability": 0.9,
+          "cost": 2,
+          "maxCapacity": 200,
+          "currentLoad": 186.01132482564006,
+          "id": "edge_290"
+        },
+        {
+          "from": "MAA",
+          "to": "BOM",
+          "mode": "air",
+          "distance": 1028,
+          "duration": 110,
+          "reliability": 0.96,
+          "cost": 40,
+          "maxCapacity": 450,
+          "currentLoad": 201.47378823157518,
+          "id": "edge_9"
+        },
+        {
+          "from": "BOM",
+          "to": "AND_HO",
+          "mode": "road",
+          "distance": 18,
+          "duration": 50,
+          "reliability": 0.85,
+          "cost": 3,
+          "maxCapacity": 200,
+          "currentLoad": 159.30796900235015,
+          "id": "edge_270"
+        }
+      ],
+      "totalDuration": 190,
+      "totalReliability": 0.7344,
+      "totalCost": 45
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T20:39:37.161Z",
+        "location": "ANR_SO",
+        "description": "Booked Electronics (0.5kg)"
+      }
+    ]
+  },
+  "IP-2025-3639": {
+    "id": "IP-2025-3639",
+    "sender": "hiuhhik",
+    "senderPhone": "5956466661",
+    "receiver": "yugiuhgkkjk",
+    "receiverPhone": "46546616",
+    "originId": "CHAN_SO",
+    "destId": "IXJ",
+    "priority": "cheapest",
+    "weight": 0.36,
+    "type": "Perishable",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T20:53:37.169Z",
+    "eta": "2025-12-11T06:18:37.169Z",
+    "route": {
+      "path": [
+        {
+          "from": "CHAN_SO",
+          "to": "DEL",
+          "mode": "road",
+          "distance": 8,
+          "duration": 25,
+          "reliability": 0.95,
+          "cost": 1,
+          "maxCapacity": 200,
+          "currentLoad": 20.837314048212182,
+          "id": "edge_253"
+        },
+        {
+          "from": "DEL",
+          "to": "PNP",
+          "mode": "road",
+          "distance": 90,
+          "duration": 90,
+          "reliability": 0.92,
+          "cost": 3,
+          "maxCapacity": 500,
+          "currentLoad": 54.30725878898971,
+          "id": "edge_246"
+        },
+        {
+          "from": "PNP",
+          "to": "UMB",
+          "mode": "road",
+          "distance": 110,
+          "duration": 100,
+          "reliability": 0.92,
+          "cost": 4,
+          "maxCapacity": 500,
+          "currentLoad": 18.90838041734127,
+          "id": "edge_247"
+        },
+        {
+          "from": "UMB",
+          "to": "PTA",
+          "mode": "rail",
+          "distance": 55,
+          "duration": 50,
+          "reliability": 0.97,
+          "cost": 2,
+          "maxCapacity": 1000,
+          "currentLoad": 73.17680219934961,
+          "id": "edge_133"
+        },
+        {
+          "from": "PTA",
+          "to": "IXJ",
+          "mode": "rail",
+          "distance": 250,
+          "duration": 300,
+          "reliability": 0.88,
+          "cost": 5,
+          "maxCapacity": 800,
+          "currentLoad": 51.63329881662766,
+          "id": "edge_207"
+        }
+      ],
+      "totalDuration": 565,
+      "totalReliability": 0.6864,
+      "totalCost": 15
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T20:53:37.169Z",
+        "location": "CHAN_SO",
+        "description": "Booked Perishable (0.36kg)"
+      }
+    ]
+  },
+  "IP-2025-2043": {
+    "id": "IP-2025-2043",
+    "sender": "syewryw",
+    "senderPhone": "44946",
+    "receiver": "grerrwhrw",
+    "receiverPhone": "876\\76\\76\\7",
+    "originId": "UMB",
+    "destId": "BHJ",
+    "priority": "cheapest",
+    "weight": 50,
+    "type": "Parcel",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T20:58:56.581Z",
+    "eta": "2025-12-12T07:38:56.581Z",
+    "route": {
+      "path": [
+        {
+          "from": "UMB",
+          "to": "PTA",
+          "mode": "rail",
+          "distance": 55,
+          "duration": 50,
+          "reliability": 0.97,
+          "cost": 2,
+          "maxCapacity": 1000,
+          "currentLoad": 0,
+          "id": "edge_133"
+        },
+        {
+          "from": "PTA",
+          "to": "IXJ",
+          "mode": "rail",
+          "distance": 250,
+          "duration": 300,
+          "reliability": 0.88,
+          "cost": 5,
+          "maxCapacity": 800,
+          "currentLoad": 31.538076605182134,
+          "id": "edge_207"
+        },
+        {
+          "from": "IXJ",
+          "to": "IXC",
+          "mode": "air",
+          "distance": 280,
+          "duration": 50,
+          "reliability": 0.92,
+          "cost": 25,
+          "maxCapacity": 300,
+          "currentLoad": 75.66060482300763,
+          "id": "edge_204"
+        },
+        {
+          "from": "IXC",
+          "to": "DEL",
+          "mode": "road",
+          "distance": 250,
+          "duration": 300,
+          "reliability": 0.9,
+          "cost": 8,
+          "maxCapacity": 300,
+          "currentLoad": 0,
+          "id": "edge_182"
+        },
+        {
+          "from": "DEL",
+          "to": "AMD",
+          "mode": "road",
+          "distance": 940,
+          "duration": 900,
+          "reliability": 0.8,
+          "cost": 20,
+          "maxCapacity": 300,
+          "currentLoad": 51.32676291119772,
+          "id": "edge_165"
+        },
+        {
+          "from": "AMD",
+          "to": "RAJ",
+          "mode": "road",
+          "distance": 220,
+          "duration": 240,
+          "reliability": 0.9,
+          "cost": 6,
+          "maxCapacity": 200,
+          "currentLoad": 52.863839523865586,
+          "id": "edge_166"
+        },
+        {
+          "from": "RAJ",
+          "to": "BHJ",
+          "mode": "rail",
+          "distance": 230,
+          "duration": 240,
+          "reliability": 0.88,
+          "cost": 5,
+          "maxCapacity": 800,
+          "currentLoad": 73.83968413181508,
+          "id": "edge_130"
+        }
+      ],
+      "totalDuration": 2080,
+      "totalReliability": 0.4478,
+      "totalCost": 71
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T20:58:56.581Z",
+        "location": "UMB",
+        "description": "Booked Parcel (50kg)"
+      }
+    ]
+  },
+  "IP-2025-3152": {
+    "id": "IP-2025-3152",
+    "sender": "Hari prasad",
+    "senderPhone": "7867\\5766\\7",
+    "receiver": "Harshita",
+    "receiverPhone": "2242434",
+    "originId": "GOA",
+    "destId": "SEC17_SO",
+    "priority": "cheapest",
+    "weight": 80,
+    "type": "Perishable",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T21:08:33.567Z",
+    "eta": "2025-12-12T03:38:33.567Z",
+    "route": {
+      "path": [
+        {
+          "from": "GOA",
+          "to": "BOM",
+          "mode": "air",
+          "distance": 430,
+          "duration": 60,
+          "reliability": 0.97,
+          "cost": 25,
+          "maxCapacity": 300,
+          "currentLoad": 25.157822257141433,
+          "id": "edge_38"
+        },
+        {
+          "from": "BOM",
+          "to": "DEL",
+          "mode": "rail",
+          "distance": 1384,
+          "duration": 960,
+          "reliability": 0.85,
+          "cost": 15,
+          "maxCapacity": 2000,
+          "currentLoad": 101.53828742602393,
+          "id": "edge_73"
+        },
+        {
+          "from": "DEL",
+          "to": "MRT",
+          "mode": "rail",
+          "distance": 70,
+          "duration": 60,
+          "reliability": 0.98,
+          "cost": 2,
+          "maxCapacity": 1500,
+          "currentLoad": 41.752392506775344,
+          "id": "edge_86"
+        },
+        {
+          "from": "MRT",
+          "to": "DED",
+          "mode": "rail",
+          "distance": 170,
+          "duration": 180,
+          "reliability": 0.9,
+          "cost": 4,
+          "maxCapacity": 800,
+          "currentLoad": 0,
+          "id": "edge_87"
+        },
+        {
+          "from": "DED",
+          "to": "SML",
+          "mode": "road",
+          "distance": 230,
+          "duration": 360,
+          "reliability": 0.85,
+          "cost": 8,
+          "maxCapacity": 200,
+          "currentLoad": 59.5439398731292,
+          "id": "edge_160"
+        },
+        {
+          "from": "SML",
+          "to": "IXC",
+          "mode": "road",
+          "distance": 115,
+          "duration": 180,
+          "reliability": 0.88,
+          "cost": 5,
+          "maxCapacity": 200,
+          "currentLoad": 83.83934812963199,
+          "id": "edge_162"
+        },
+        {
+          "from": "IXC",
+          "to": "CHD_GPO",
+          "mode": "road",
+          "distance": 8,
+          "duration": 20,
+          "reliability": 0.98,
+          "cost": 2,
+          "maxCapacity": 500,
+          "currentLoad": 138.17918070166775,
+          "id": "edge_419"
+        },
+        {
+          "from": "CHD_GPO",
+          "to": "SEC17_SO",
+          "mode": "road",
+          "distance": 2,
+          "duration": 10,
+          "reliability": 0.98,
+          "cost": 1,
+          "maxCapacity": 300,
+          "currentLoad": 52.49529121240557,
+          "id": "edge_421"
+        }
+      ],
+      "totalDuration": 1830,
+      "totalReliability": 0.5224,
+      "totalCost": 62
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T21:08:33.567Z",
+        "location": "GOA",
+        "description": "Booked Perishable (80kg)"
+      }
+    ]
+  },
+  "IP-2025-5184": {
+    "id": "IP-2025-5184",
+    "sender": "Hari prasad",
+    "senderPhone": "7867\\5766\\7",
+    "receiver": "Harshita",
+    "receiverPhone": "8772727272",
+    "originId": "MUZ",
+    "destId": "CP_HO",
+    "priority": "cheapest",
+    "weight": 80,
+    "type": "Parcel",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T21:11:48.462Z",
+    "eta": "2025-12-11T17:26:48.462Z",
+    "route": {
+      "path": [
+        {
+          "from": "MUZ",
+          "to": "PAT",
+          "mode": "road",
+          "distance": 75,
+          "duration": 120,
+          "reliability": 0.85,
+          "cost": 3,
+          "maxCapacity": 500,
+          "currentLoad": 56.619651641859406,
+          "id": "edge_565"
+        },
+        {
+          "from": "PAT",
+          "to": "CCU",
+          "mode": "air",
+          "distance": 470,
+          "duration": 60,
+          "reliability": 0.95,
+          "cost": 25,
+          "maxCapacity": 250,
+          "currentLoad": 28.8681489689906,
+          "id": "edge_34"
+        },
+        {
+          "from": "CCU",
+          "to": "DEL",
+          "mode": "rail",
+          "distance": 1447,
+          "duration": 1020,
+          "reliability": 0.82,
+          "cost": 15,
+          "maxCapacity": 1800,
+          "currentLoad": 43.31302412435437,
+          "id": "edge_75"
+        },
+        {
+          "from": "DEL",
+          "to": "CP_HO",
+          "mode": "road",
+          "distance": 5,
+          "duration": 15,
+          "reliability": 0.98,
+          "cost": 1,
+          "maxCapacity": 200,
+          "currentLoad": 142.46806758217215,
+          "id": "edge_248"
+        }
+      ],
+      "totalDuration": 1215,
+      "totalReliability": 0.6489,
+      "totalCost": 44
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T21:11:48.462Z",
+        "location": "MUZ",
+        "description": "Booked Parcel (80kg)"
+      }
+    ]
+  },
+  "IP-2025-6834": {
+    "id": "IP-2025-6834",
+    "sender": "Hari prasad",
+    "senderPhone": "7867\\5766\\7",
+    "receiver": "Harshita",
+    "receiverPhone": "5357837737",
+    "originId": "BJU",
+    "destId": "ROH_HO",
+    "priority": "cheapest",
+    "weight": 80,
+    "type": "Electronics",
+    "fragile": true,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T21:14:20.905Z",
+    "eta": "2025-12-11T18:29:20.905Z",
+    "route": {
+      "path": [
+        {
+          "from": "BJU",
+          "to": "PAT",
+          "mode": "road",
+          "distance": 110,
+          "duration": 150,
+          "reliability": 0.88,
+          "cost": 4,
+          "maxCapacity": 500,
+          "currentLoad": 58.211323929565665,
+          "id": "edge_569"
+        },
+        {
+          "from": "PAT",
+          "to": "CCU",
+          "mode": "air",
+          "distance": 470,
+          "duration": 60,
+          "reliability": 0.95,
+          "cost": 25,
+          "maxCapacity": 250,
+          "currentLoad": 21.42851097486625,
+          "id": "edge_34"
+        },
+        {
+          "from": "CCU",
+          "to": "DEL",
+          "mode": "rail",
+          "distance": 1447,
+          "duration": 1020,
+          "reliability": 0.82,
+          "cost": 15,
+          "maxCapacity": 1800,
+          "currentLoad": 21.897713646710425,
+          "id": "edge_75"
+        },
+        {
+          "from": "DEL",
+          "to": "ROH_HO",
+          "mode": "road",
+          "distance": 20,
+          "duration": 45,
+          "reliability": 0.9,
+          "cost": 2,
+          "maxCapacity": 200,
+          "currentLoad": 109.3512132311182,
+          "id": "edge_254"
+        }
+      ],
+      "totalDuration": 1275,
+      "totalReliability": 0.617,
+      "totalCost": 46
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T21:14:20.905Z",
+        "location": "BJU",
+        "description": "Booked Electronics (80kg) [Fragile]"
+      }
+    ]
+  },
+  "IP-2025-8155": {
+    "id": "IP-2025-8155",
+    "sender": "Hari prasad",
+    "senderPhone": "7867\\5766\\7",
+    "receiver": "Harshita",
+    "receiverPhone": "675757",
+    "originId": "MAN_TR_SO",
+    "destId": "JAM",
+    "priority": "eco",
+    "weight": 80,
+    "type": "Parcel",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T21:17:31.955Z",
+    "eta": "2025-12-11T22:22:31.955Z",
+    "route": {
+      "path": [
+        {
+          "from": "MAN_TR_SO",
+          "to": "CHD_GPO",
+          "mode": "road",
+          "distance": 8,
+          "duration": 25,
+          "reliability": 0.92,
+          "cost": 2,
+          "maxCapacity": 300,
+          "currentLoad": 56.19893357152762,
+          "id": "edge_426"
+        },
+        {
+          "from": "CHD_GPO",
+          "to": "IXC",
+          "mode": "road",
+          "distance": 8,
+          "duration": 20,
+          "reliability": 0.98,
+          "cost": 2,
+          "maxCapacity": 500,
+          "currentLoad": 84.99586346042517,
+          "id": "edge_420"
+        },
+        {
+          "from": "IXC",
+          "to": "DEL",
+          "mode": "road",
+          "distance": 250,
+          "duration": 300,
+          "reliability": 0.9,
+          "cost": 8,
+          "maxCapacity": 300,
+          "currentLoad": 20.830447269549786,
+          "id": "edge_182"
+        },
+        {
+          "from": "DEL",
+          "to": "JAI",
+          "mode": "rail",
+          "distance": 280,
+          "duration": 240,
+          "reliability": 0.92,
+          "cost": 5,
+          "maxCapacity": 1200,
+          "currentLoad": 43.152592600540636,
+          "id": "edge_90"
+        },
+        {
+          "from": "JAI",
+          "to": "UDR",
+          "mode": "rail",
+          "distance": 400,
+          "duration": 360,
+          "reliability": 0.89,
+          "cost": 7,
+          "maxCapacity": 800,
+          "currentLoad": 65.1546467377388,
+          "id": "edge_92"
+        },
+        {
+          "from": "UDR",
+          "to": "AMD",
+          "mode": "rail",
+          "distance": 260,
+          "duration": 240,
+          "reliability": 0.91,
+          "cost": 5,
+          "maxCapacity": 800,
+          "currentLoad": 0,
+          "id": "edge_93"
+        },
+        {
+          "from": "AMD",
+          "to": "RAJ",
+          "mode": "rail",
+          "distance": 220,
+          "duration": 240,
+          "reliability": 0.92,
+          "cost": 5,
+          "maxCapacity": 1000,
+          "currentLoad": 25.952181667458795,
+          "id": "edge_129"
+        },
+        {
+          "from": "RAJ",
+          "to": "JAM",
+          "mode": "rail",
+          "distance": 90,
+          "duration": 80,
+          "reliability": 0.95,
+          "cost": 2,
+          "maxCapacity": 800,
+          "currentLoad": 108.07888340266153,
+          "id": "edge_213"
+        }
+      ],
+      "totalDuration": 1505,
+      "totalReliability": 0.5284,
+      "totalCost": 36
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T21:17:31.955Z",
+        "location": "MAN_TR_SO",
+        "description": "Booked Parcel (80kg)"
+      }
+    ]
+  },
+  "IP-2025-4735": {
+    "id": "IP-2025-4735",
+    "sender": "Hari prasad",
+    "senderPhone": "7867\\5766\\7",
+    "receiver": "joker",
+    "receiverPhone": "75\\\\5\\5\\\\5",
+    "originId": "MAN_TR_SO",
+    "destId": "GOA",
+    "priority": "reliable",
+    "weight": 80,
+    "type": "Parcel",
+    "fragile": false,
+    "status": "Booked",
+    "bookedAt": "2025-12-10T21:22:08.044Z",
+    "eta": "2025-12-11T01:52:08.044Z",
+    "route": {
+      "path": [
+        {
+          "from": "MAN_TR_SO",
+          "to": "CHD_GPO",
+          "mode": "road",
+          "distance": 8,
+          "duration": 25,
+          "reliability": 0.92,
+          "cost": 2,
+          "maxCapacity": 300,
+          "currentLoad": 64.84389741312704,
+          "id": "edge_426"
+        },
+        {
+          "from": "CHD_GPO",
+          "to": "IXC",
+          "mode": "road",
+          "distance": 8,
+          "duration": 20,
+          "reliability": 0.98,
+          "cost": 2,
+          "maxCapacity": 500,
+          "currentLoad": 29.784094968944174,
+          "id": "edge_420"
+        },
+        {
+          "from": "IXC",
+          "to": "DEL",
+          "mode": "air",
+          "distance": 240,
+          "duration": 45,
+          "reliability": 0.98,
+          "cost": 25,
+          "maxCapacity": 400,
+          "currentLoad": 16.81147711476607,
+          "id": "edge_60"
+        },
+        {
+          "from": "DEL",
+          "to": "BOM",
+          "mode": "air",
+          "distance": 1148,
+          "duration": 120,
+          "reliability": 0.95,
+          "cost": 50,
+          "maxCapacity": 500,
+          "currentLoad": 26.59847343013977,
+          "id": "edge_0"
+        },
+        {
+          "from": "BOM",
+          "to": "GOA",
+          "mode": "air",
+          "distance": 430,
+          "duration": 60,
+          "reliability": 0.97,
+          "cost": 25,
+          "maxCapacity": 300,
+          "currentLoad": 0,
+          "id": "edge_39"
+        }
+      ],
+      "totalDuration": 270,
+      "totalReliability": 0.8142,
+      "totalCost": 104
+    },
+    "history": [
+      {
+        "status": "Booked",
+        "timestamp": "2025-12-10T21:22:08.044Z",
+        "location": "MAN_TR_SO",
+        "description": "Booked Parcel (80kg)"
+      }
+    ]
+  }
+}
